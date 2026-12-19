@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-fedora-maintenance
-description: Maintain SigmaOS-linux-fedora (system): SigmaOS component SigmaOS-linux-fedora
+description: "Maintain SigmaOS-linux-fedora (system): SigmaOS component SigmaOS-linux-fedora"
 ---
 
 # SigmaOS-linux-fedora Maintenance & Parity Skill
