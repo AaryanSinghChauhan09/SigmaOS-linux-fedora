@@ -1,6 +1,6 @@
 # SigmaOS-linux-fedora
 
-SigmaOS component SigmaOS-linux-fedora
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
