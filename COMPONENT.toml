@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-linux-fedora"
-description = "SigmaOS component SigmaOS-linux-fedora"
+description = "Linux distribution persona for SigmaOS"
 version = "0.1.0"
 tier = 2
 
